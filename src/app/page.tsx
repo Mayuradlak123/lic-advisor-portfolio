@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -22,6 +23,20 @@ import {
   galleryItems,
 } from "@/data/advisor";
 import { SectionHeading } from "@/components/SectionHeading";
+
+export const metadata: Metadata = {
+  title: {
+    absolute: `${advisorProfile.name} | Senior LIC Life Insurance Advisor — 40 Years of Trust`,
+  },
+  description: `Official advisory portfolio of ${advisorProfile.name} (${advisorProfile.phone}). Celebrating 40 years (1986–2026) with LIC of India — explore policies, maturity calculators, Chairman's Club & MDRT honours, and client feedback.`,
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: `${advisorProfile.name} | 40 Years of Trusted LIC Advisory`,
+    description: `2,400+ families protected across three generations. Call or WhatsApp ${advisorProfile.phone} for policy reviews, new LIC plans, and claim support.`,
+    url: advisorProfile.siteUrl,
+    images: [{ url: "/images/advisor-portrait.jpg", width: 900, height: 1200, alt: `${advisorProfile.name} — LIC Advisor` }],
+  },
+};
 
 const featuredCategories = [
   {

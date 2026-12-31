@@ -8,6 +8,13 @@ import { AchievementsClient } from "@/components/AchievementsClient";
 export const metadata: Metadata = {
   title: "Awards, Recognition & Club Honours",
   description: `Explore 40 years of national and international distinctions earned by ${advisorProfile.name}, including LIC Chairman's Club, MDRT Life Member, Galaxy Club, and Persistency awards.`,
+  alternates: { canonical: "/achievements" },
+  openGraph: {
+    title: `Awards & Club Honours | ${advisorProfile.name} — LIC Advisor`,
+    description: `18+ years Chairman's Club, 10+ MDRT qualifications, and 96%+ persistency excellence over 40 years.`,
+    url: `${advisorProfile.siteUrl}/achievements`,
+    images: [{ url: "/images/ceremony-stage.jpg", width: 1200, height: 675, alt: `${advisorProfile.name} — LIC Awards & Recognition` }],
+  },
 };
 
 export default function AchievementsPage() {
