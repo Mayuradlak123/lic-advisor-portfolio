@@ -1,0 +1,32 @@
+import type { Metadata } from "next";
+import { SectionHeading } from "@/components/SectionHeading";
+import { GalleryClient } from "@/components/GalleryClient";
+
+export const metadata: Metadata = {
+  title: "Photo Gallery & Milestones",
+  description:
+    "Browse moments from four decades of LIC advisory — annual award ceremonies, financial literacy seminars, family consultations, and heritage milestones.",
+};
+
+export default function GalleryPage() {
+  return (
+    <>
+      <section className="cream-editorial-surface border-b border-stone py-14 lg:py-18">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <SectionHeading
+            as="h1"
+            kicker="Visual Chronicle"
+            title="Moments & Milestones (1986 – 2026)"
+            description="A visual archive of annual recognition galas, community financial literacy workshops, advisory chamber snapshots, and multi-generational client relationships."
+          />
+        </div>
+      </section>
+
+      <section className="bg-ivory py-14 lg:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <GalleryClient />
+        </div>
+      </section>
+    </>
+  );
+}
