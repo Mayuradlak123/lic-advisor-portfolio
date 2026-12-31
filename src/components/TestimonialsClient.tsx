@@ -191,7 +191,7 @@ export function TestimonialsClient() {
               type="text"
               value={city}
               onChange={(e) => setCity(e.target.value)}
-              placeholder="e.g., Pune"
+              placeholder="e.g., Sausar"
               className="w-full rounded-sm border border-stone bg-paper px-3.5 py-2.5 text-sm text-ink focus:border-gold-600 focus:outline-none"
             />
           </div>

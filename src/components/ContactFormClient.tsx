@@ -169,7 +169,7 @@ export function ContactFormClient() {
                   type="text"
                   value={city}
                   onChange={(e) => setCity(e.target.value)}
-                  placeholder="e.g., Pune, India"
+                  placeholder="e.g., Borgaon, Sausar, MP"
                   className="w-full rounded-sm border border-stone bg-ivory/60 px-3.5 py-2.5 text-sm text-ink focus:border-gold-600 focus:bg-paper focus:outline-none"
                 />
               </div>
