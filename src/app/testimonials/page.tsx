@@ -6,8 +6,15 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { TestimonialsClient } from "@/components/TestimonialsClient";
 
 export const metadata: Metadata = {
-  title: "Client Stories & Feedback",
+  title: "Client Stories & Verified Reviews",
   description: `Read heartfelt reviews and multi-generational client stories from families served by ${advisorProfile.name} over 40 years with LIC of India.`,
+  alternates: { canonical: "/testimonials" },
+  openGraph: {
+    title: `Client Stories & Feedback | ${advisorProfile.name} — LIC Advisor`,
+    description: `Three generations of client trust across claim support, child education, retirement planning, and family protection.`,
+    url: `${advisorProfile.siteUrl}/testimonials`,
+    images: [{ url: "/images/family-meeting.jpg", width: 1200, height: 900, alt: `Multi-generational families advised by ${advisorProfile.name}` }],
+  },
 };
 
 export default function TestimonialsPage() {

@@ -8,9 +8,10 @@
  */
 
 export const advisorProfile = {
-  name: "Rajesh K. Sharma",
-  shortName: "R. K. Sharma",
-  initials: "RS",
+  siteUrl: "https://lahubaadlak.in", // Update this to your live deployed domain once published
+  name: "Lahuba Adlak",
+  shortName: "Lahuba Adlak",
+  initials: "LA",
   title: "Senior LIC Life Insurance Advisor",
   subtitle: "Chairman's Club Member · MDRT Qualifying & Life Member",
   sinceYear: 1986,
@@ -20,10 +21,10 @@ export const advisorProfile = {
   irdaiLicense: "IRDAI Licensed Insurance Agent",
   division: "Mumbai Metropolitan Division (Sample — Edit in src/data/advisor.ts)",
   city: "Pune, Maharashtra",
-  phone: "+91 98200 12345",
-  phoneHref: "tel:+919820012345",
-  whatsappNumber: "919820012345",
-  email: "advisory@rksharma-licportfolio.in",
+  phone: "+91 70007 85023",
+  phoneHref: "tel:+917000785023",
+  whatsappNumber: "917000785023",
+  email: "advisory@lahubaadlak.in",
   officeAddress: "Suite 402, Heritage Chambers, Shivajinagar, Pune – 411005, Maharashtra",
   officeHours: "Mon – Sat: 9:30 AM – 7:00 PM · Sun by prior appointment",
   serviceAreas: [
@@ -504,7 +505,7 @@ export const testimonials: Testimonial[] = [
     rating: 5,
     featured: true,
     quote:
-      "My father took his very first LIC policy with Sharma ji in 1988 over a cup of tea in our living room. Today, he manages policies for me, my wife, and our two children who just began university. Over nearly four decades, he has never pushed a single plan we didn’t need — every maturity arrived on time, and every nominee detail has stayed spotless.",
+      "My father took his very first LIC policy with Lahuba Adlak ji in 1988 over a cup of tea in our living room. Today, he manages policies for me, my wife, and our two children who just began university. Over nearly four decades, he has never pushed a single plan we didn’t need — every maturity arrived on time, and every nominee detail has stayed spotless.",
   },
   {
     id: "deshmukh-claim",
@@ -516,7 +517,7 @@ export const testimonials: Testimonial[] = [
     clientSince: "1999",
     rating: 5,
     quote:
-      "When we lost my husband suddenly in 2021, paperwork was the last thing our family could bear. Sharma ji came to our home, gently organised every document, followed up with the branch personally, and ensured the full claim reached our account without a single stressful trip. That kindness cannot be measured in numbers.",
+      "When we lost my husband suddenly in 2021, paperwork was the last thing our family could bear. Adlak ji came to our home, gently organised every document, followed up with the branch personally, and ensured the full claim reached our account without a single stressful trip. That kindness cannot be measured in numbers.",
   },
   {
     id: "patel-business",
@@ -588,7 +589,7 @@ export const testimonials: Testimonial[] = [
     clientSince: "2007",
     rating: 5,
     quote:
-      "As a CA, I scrutinise every financial illustration closely. Sharma ji is transparent about guarantees versus non-guaranteed bonuses, understands tax laws thoroughly, and earns respect the honest way.",
+      "As a CA, I scrutinise every financial illustration closely. Adlak ji is transparent about guarantees versus non-guaranteed bonuses, understands tax laws thoroughly, and earns respect the honest way.",
   },
 ];
 

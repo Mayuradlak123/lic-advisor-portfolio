@@ -6,8 +6,14 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { ContactFormClient } from "@/components/ContactFormClient";
 
 export const metadata: Metadata = {
-  title: "Contact & Book a Consultation",
-  description: `Schedule a complimentary LIC policy consultation, portfolio review, or claim assistance call with ${advisorProfile.name}.`,
+  title: "Contact & Book LIC Consultation",
+  description: `Call or WhatsApp ${advisorProfile.name} at ${advisorProfile.phone} to schedule a complimentary LIC policy consultation, portfolio review, or claim assistance call.`,
+  alternates: { canonical: "/contact" },
+  openGraph: {
+    title: `Contact ${advisorProfile.name} | LIC Life Insurance Advisor`,
+    description: `Call or WhatsApp ${advisorProfile.phone} for new LIC policy guidance, annual bond reviews, or claim settlement help.`,
+    url: `${advisorProfile.siteUrl}/contact`,
+  },
 };
 
 export default function ContactPage() {

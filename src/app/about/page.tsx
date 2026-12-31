@@ -10,8 +10,15 @@ import {
 import { SectionHeading } from "@/components/SectionHeading";
 
 export const metadata: Metadata = {
-  title: "40-Year Journey & Philosophy",
-  description: `Discover the 40-year journey (1986–2026) of ${advisorProfile.name}, Senior LIC Life Insurance Advisor, Chairman's Club Member, and MDRT Life Member.`,
+  title: "40-Year Journey & Philosophy (1986–2026)",
+  description: `Discover the 40-year journey (1986–2026) of ${advisorProfile.name}, Senior LIC Life Insurance Advisor, Chairman's Club Member, and MDRT Life Member serving over 2,400 families.`,
+  alternates: { canonical: "/about" },
+  openGraph: {
+    title: `40-Year Journey | ${advisorProfile.name} — LIC Advisor`,
+    description: `From handwritten ledgers in 1986 to multi-generational financial stewardship in 2026.`,
+    url: `${advisorProfile.siteUrl}/about`,
+    images: [{ url: "/images/heritage-desk-detail.jpg", width: 1200, height: 900, alt: `${advisorProfile.name} — 40 Years of LIC Advisory` }],
+  },
 };
 
 export default function AboutPage() {

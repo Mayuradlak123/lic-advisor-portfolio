@@ -1,11 +1,17 @@
 import type { Metadata } from "next";
+import { advisorProfile } from "@/data/advisor";
 import { SectionHeading } from "@/components/SectionHeading";
 import { CalculatorClient } from "@/components/CalculatorClient";
 
 export const metadata: Metadata = {
-  title: "Maturity Corpus & Protection Estimator",
-  description:
-    "Estimate your long-term savings corpus or evaluate your family's ideal Human Life Value (HLV) protection gap with our interactive planning tools.",
+  title: "LIC Maturity Corpus & Life Cover Calculator",
+  description: `Estimate your long-term LIC savings corpus or family Human Life Value (HLV) protection gap with ${advisorProfile.name}'s interactive planning calculators.`,
+  alternates: { canonical: "/calculator" },
+  openGraph: {
+    title: `Maturity Corpus & Protection Calculator | ${advisorProfile.name}`,
+    description: `Free illustrative savings maturity estimator and family protection gap (HLV) calculator in Indian Rupees.`,
+    url: `${advisorProfile.siteUrl}/calculator`,
+  },
 };
 
 export default function CalculatorPage() {
